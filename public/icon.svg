@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141826"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="90" y1="90" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#A16207"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="256" y1="120" x2="256" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="90" stroke="url(#gold)" stroke-width="4" stroke-opacity="0.45"/>
+  <circle cx="256" cy="264" r="144" stroke="url(#crimson)" stroke-width="3" stroke-opacity="0.45"/>
+  <!-- Jester / Spy Crown -->
+  <path d="M168 205 C154 146, 114 122, 112 154 C110 180, 146 194, 168 205 Z" fill="url(#crimson)" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M344 205 C358 146, 398 122, 400 154 C402 180, 366 194, 344 205 Z" fill="url(#crimson)" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M168 205 C190 138, 228 110, 256 90 C284 110, 322 138, 344 205 C304 192, 208 192, 168 205 Z" fill="#171B2A" stroke="url(#gold)" stroke-width="4.5"/>
+  <circle cx="112" cy="148" r="10" fill="url(#gold)"/>
+  <circle cx="400" cy="148" r="10" fill="url(#gold)"/>
+  <circle cx="256" cy="84" r="12" fill="url(#gold)"/>
+  <!-- Masquerade Mask -->
+  <path d="M138 248 C138 210, 204 200, 256 218 C308 200, 374 210, 374 248 C374 308, 322 362, 256 382 C190 362, 138 308, 138 248 Z" fill="#111420" stroke="url(#gold)" stroke-width="6"/>
+  <path d="M172 264 C188 244, 222 246, 236 268 C218 286, 186 284, 172 264 Z" fill="url(#gold)"/>
+  <path d="M340 264 C324 244, 290 246, 276 268 C294 286, 326 284, 340 264 Z" fill="url(#gold)"/>
+  <circle cx="204" cy="264" r="7" fill="#090B10"/>
+  <circle cx="308" cy="264" r="7" fill="#090B10"/>
+  <path d="M256 254 L268 282 L256 302 L244 282 Z" fill="url(#crimson)"/>
+  <path d="M196 320 C224 346, 288 346, 316 320 C288 334, 224 334, 196 320 Z" fill="url(#gold)"/>
+</svg>
